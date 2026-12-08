@@ -1,6 +1,6 @@
 {
-  "versionName": "1.3.3",
-  "versionCode": 17,
-  "apkUrl": "https://github.com/eslamfifty40-byte/Receiver-Remote-updates/releases/download/v1.3.3/ReceiverRemote-v1.3.3.apk",
-  "notes": "إصلاح: علامة آخر زرار دوست عليه كانت بتفضل ثابتة حتى بعد ما تخرج من التطبيق وترجع له — دلوقتي العلامة لزيارة الشاشة الحالية بس، وأول ما تخرج بتتمسح وترجع الشاشة نضيفة."
+  "versionName": "1.3.4",
+  "versionCode": 18,
+  "apkUrl": "https://github.com/eslamfifty40-byte/Receiver-Remote-updates/releases/download/v1.3.4/ReceiverRemote-v1.3.4.apk",
+  "notes": "لجهاز هيوماكس 999 HD: شلنا جدول ALi من الإقران خالص (أكواده كانت بتفتح قوائم على جهازك فالحفظ كان بيتلخبط)، والإقران دلوقتي يبدأ بجدول Golden Interstar وبعده Starcom. وبعد ما تحفظ أي ريموت للهيوماكس، التطبيق هيقترح عليك المعايرة التلقائية عشان كل زرار يتقفل على وظيفته على جهازك."
 }
